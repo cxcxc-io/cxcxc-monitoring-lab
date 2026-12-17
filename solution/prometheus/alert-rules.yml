@@ -10,7 +10,7 @@ groups:
 
       # 流量暴增：最近一分鐘平均每秒請求數超過 5
       - alert: CxcxcTrafficSpike
-        expr: rate(nginx_http_requests_total[1m]) > 5   # 門檻待實測後再定
+        expr: rate(nginx_http_requests_total[1m]) > 5
         for: 30s
         annotations:
           summary: cxcxc-web 每秒請求數超過 5
