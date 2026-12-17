@@ -4,7 +4,7 @@ name: cxcxc
 services:
   # 公司網站：nginx 送出網頁，另外開一個只給內部讀的狀態頁
   cxcxc-web:
-    image: nginx:stable-alpine
+    image: nginx:1.30.9-alpine
     ports:
       - "8080:80"        # 主機 8080 → 容器 80：給訪客看網站
       - "8081:8081"      # 主機 8081 → 容器 8081：狀態頁，開放只為了讓我們看原始內容，正式環境可以不開
